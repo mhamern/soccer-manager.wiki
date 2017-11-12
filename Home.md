@@ -1,4 +1,4 @@
-![CI status](https://travis-ci.org/409754/soccer-manager.svg?branch=master)
+![CI status](https://travis-ci.org/Korocant/soccer-manager.svg?branch=master)
 
 # Soccer manager
 Soccer manager is PA165 Enterprise Java project and game where you can become manager of soccer team.
